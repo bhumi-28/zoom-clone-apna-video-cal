@@ -1,4 +1,4 @@
-<h1 align="center">Zoom Clone - Apna Video Call</h1>
+<h1 align="center">Apna Video Call</h1>
 
 <p align="center">
 	A full-stack real-time video calling application built with React, WebRTC, Socket.IO, Express, and MongoDB.
