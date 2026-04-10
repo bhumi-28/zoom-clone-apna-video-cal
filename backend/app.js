@@ -25,7 +25,7 @@ const start = async () => {
     app.set("mongo_user")
 
     try {
-        const connectionDb = await mongoose.connect("mongodb+srv://imdigitalashish:imdigitalashish@cluster0.cujabk4.mongodb.net/")
+        const connectionDb = await mongoose.connect("MongoDB Atlas Database URI")
         console.log(`MONGO Connected DB HOst: ${connectionDb.connection.host}`)
     } catch (error) {
         console.log("MongoDB connection failed. Starting server in fallback mode.")
